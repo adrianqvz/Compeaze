@@ -1,0 +1,156 @@
+/* ------------------------------------- */
+/*  GLOBAL TYPOGRAPHY                   */
+/* ------------------------------------- */
+
+#context_title {
+  margin-top: 40px;
+  margin-bottom: 10px;
+
+  font-size: 100px;
+  font-family: "Figtree", sans-serif;
+  font-weight: bolder;
+  letter-spacing: -3px;
+  text-align: center;
+
+  background-image: radial-gradient(
+    circle at 30% 100%,
+    #4c85ff 0%,
+    #00154e 70%,
+    #000144 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+
+.context p {
+  font-family: "Figtree", sans-serif;
+  font-size: 16px;
+  text-align: justify;
+  text-indent: 2em;
+  margin-bottom: 40px;
+}
+
+.content {
+  width: 85vw;
+  margin: auto;
+}
+
+.content h1 {
+  font-family: "Figtree", sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+  letter-spacing: -1px;
+  color: #000144;
+}
+
+
+/* ------------------------------------- */
+/*  MS OFFICE INSTALLATION SECTION       */
+/* ------------------------------------- */
+.ms_word_steps {
+  display: flex;
+  flex-wrap: nowrap;     
+  gap: 30px;
+  padding: 50px 20px;
+  overflow-x: auto;    
+}
+
+.step {
+  width: fit-content;
+  display: flex;
+  flex-direction: column;
+}
+
+.step .image {
+  width: 400px;
+  height: 200px;
+  background-color: #000144;
+  border-radius: 10px;
+
+  margin-top: auto;       
+}
+
+
+.copy-script {
+  display: inline-block;
+  padding: 10px 15px;
+  background: #00154e;
+  color: #fff;
+  border-radius: 8px;
+  cursor: pointer;
+  user-select: none;
+  font-family: monospace;
+  font-size: 15px;
+}
+
+.copied-message {
+  display: none;
+  margin-left: 10px;
+  color: green;
+  font-weight: 600;
+  font-family: Figtree, sans-serif;
+}
+
+
+/* ------------------------------------- */
+/*  IMAGE / PLACEHOLDER BLOCKS           */
+/* ------------------------------------- */
+
+#image {
+  width: 400px;
+  height: 200px;
+  background-color: #000144;
+  border-radius: 10px;
+}
+
+
+/* ------------------------------------- */
+/*  SCROLLBAR STYLING                    */
+/* ------------------------------------- */
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #a0a0a0;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #ffffff27;
+  border-radius: 50px;
+  backdrop-filter: blur(20px);
+}
+
+
+/* ------------------------------------- */
+/*  CTA BUTTON                           */
+/* ------------------------------------- */
+
+#call_to_action {
+  width: 300px;
+
+  padding: 15px 25px;
+  border: none;
+  border-radius: 50px;
+
+  cursor: pointer;
+
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  color: white;
+
+  background-image: radial-gradient(
+    circle at 50% -50%,
+    #4c85ff 20%,
+    #00154e 80%
+  );
+  background-size: 300% 300%;
+  
+  transition: 
+    background-position 1s ease-in-out,
+    transform 0.3s ease;
+}

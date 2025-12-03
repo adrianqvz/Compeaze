@@ -1,0 +1,204 @@
+/* ================================
+   GLOBAL / GENERAL
+================================ */
+.context {
+  margin: auto;
+  margin-bottom: 50px;
+  height: fit-content;
+  display: flex;
+  flex-direction: column;
+}
+
+#context_title {
+  margin-bottom: 10px;
+  font-size: 50px;
+  font-family: "Figtree", sans-serif;
+  font-weight: bolder;
+  letter-spacing: -3px;
+  line-height: -1.8;
+  background-image: radial-gradient(circle at 30% 100%, #4c85ff 0%, #00154e 70%, #000144 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  text-align: left;
+}
+
+.context p {
+  font-family: figtree;
+  font-size: 16px;
+  text-align: justify;
+  text-indent: 2em;
+  margin-bottom: 40px;
+}
+
+/* ================================
+   ABOUT CATEGORIES
+================================ */
+.about_categories {
+  display: flex;
+  width: 85vw;
+  font-family: figtree;
+  margin: auto auto 20px;
+  gap: 30px;
+}
+
+.about_categories h1 {
+  font-family: figtree;
+  font-weight: bolder;
+  color: #000144;
+}
+
+.about_categories p {
+  text-align: justify;
+  text-indent: 2em;
+  color: #000144;
+}
+
+
+/* ================================
+   TEAM SECTION
+================================ */
+.team {
+    display: flex;
+    justify-content: flex-end;
+    gap: 30px;
+}
+
+/* Image takes 60% */
+#team_image {
+    background-color: #000144;
+    width: 60%;
+    height: 100%; /* optional */
+}
+
+/* Text takes 40% */
+.team_content {
+    width: 40%;
+}
+
+
+.team_members {
+  width: 80vw;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px;
+}
+
+.member-card {
+  display: flex;
+  justify-content: flex-end;
+  width: 50vw;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.member-card.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.member-card h1 {
+  font-size: 40px;
+  font-family: "Figtree", sans-serif;
+  font-weight: bolder;
+  letter-spacing: -1px;
+  line-height: -1.8;
+  background-image: radial-gradient(circle at 0px 10px, #002a86 0%, #000144 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+
+.member-card p {
+  font-size: 16px;
+  color: #000144;
+  font-family: "Figtree", sans-serif;
+}
+
+.contact {
+  display: flex;
+  flex-direction: row;
+  height: 50px;
+  gap: 20px;
+}
+
+/* ================================
+   TEAM IMAGE / COMPOSITION
+================================ */
+.group_mission_composition {
+  display: flex;
+  padding: 40px;
+  background-color: #fff;
+  font-family: "Figtree", sans-serif;
+  gap: 100px;
+}
+
+.group_mission_composition p{
+  font-size: 16px;
+  color: #000144;
+}
+.mission_acknowledgement {
+  width: 40vw;
+}
+
+
+/* ================================
+   BUTTONS
+================================ */
+
+.view-btn {
+  border: none;
+  border-radius: 20px;
+  padding: 8px 17px;
+  color: #fff;
+  background-color: #00154e;
+  font-family: "Figtree", sans-serif;
+  margin-bottom: 10px;
+  cursor: pointer;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+/* ================================
+   IMAGES
+================================ */
+.image {
+  display: flex;
+  align-items: flex-end;
+  width: 400px;
+}
+
+.image img {
+  width: 120%;
+  height: 120%;
+  object-fit: contain;
+}
+
+/* ================================
+   PROCESS SECTION
+================================ */
+.process ul {
+  color: #000144;
+}
+#image_process{
+  background-color: red;
+  width: 100%;
+  height: 300px;
+  object-fit: contain;
+  margin-bottom: 50px;
+}
+
+.acknowledgement{
+  width: 80vw;
+  margin: auto;
+  font-family: "Figtree", sans-serif;
+}
+
+.main{
+  width: 80vw;
+  margin: auto;
+}
